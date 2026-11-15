@@ -18,8 +18,8 @@ Kryptex PRL & Quantus endpoints (TCP & SSL)
 
 | GPU | Hashrate | Board power | Core clock |
 |---|---|---|---|
-| RTX 5070 Ti | 202.2 TH/s | 198 W | 2850 MHz |
-| RTX 4080 SUPER | 211.7 TH/s | 206 W | 2600 MHz |
+| RTX 5070 Ti | 203.3 TH/s | 190 W | 2860 MHz |
+| RTX 4080 SUPER | 219.5 TH/s | 205 W | 2690 MHz |
 | RTX 3070 Laptop GPU | 68.3 TH/s | 83 W | 1675 MHz |
 
 ## HiveOS
