@@ -11,7 +11,7 @@ Dev fee: 0.75%
 
 ## Supported pools
 
-Kryptex PRL & Quantus endpoints (TCP & SSL)
+Kryptex & Peryn
 
 
 ## Performance (tested)
