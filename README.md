@@ -18,9 +18,9 @@ Kryptex & Peryn
 
 | GPU | Hashrate | Board power | Core clock |
 |---|---|---|---|
-| RTX 5070 Ti | 203.3 TH/s | 190 W | 2860 MHz |
-| RTX 4080 SUPER | 219.5 TH/s | 205 W | 2690 MHz |
-| RTX 3070 Laptop GPU | 68.3 TH/s | 83 W | 1675 MHz |
+| RTX 5070 Ti | 213.5 TH/s | 200 W | 3000 MHz |
+| RTX 4080 SUPER | 225.8 TH/s | 205 W | 2750 MHz |
+| RTX 3070 Laptop GPU | 69.9 TH/s | 79 W | 1700 MHz |
 
 ## HiveOS
 
@@ -42,11 +42,6 @@ To enable offset tuning, add `--tune` to the flight sheet's Extra config.
 
 `--tune-reset` deletes all existing tuning files and retunes every GPU from scratch.
 
-By default, autotune stops when a step saves less than 0.3 W. To lower this threshold, add the `--tune-plateau` setting. For example, to keep tuning until a step saves less than 0.1 W, add the following to the flight sheet's Extra config:
-
-```
---tune --tune-plateau 0.1
-```
 
 ## Disclosures
 
