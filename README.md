@@ -32,7 +32,7 @@ Flight sheet, with Miner set to **Custom**:
 | Installation URL | the release link of `pin-miner-2.10.tar.gz` |
 | Hash algorithm | `pearlhash` |
 | Wallet and worker template | `%WAL%` or `%WAL%.%WORKER_NAME%` (with `%WAL%` the rig's worker name is added automatically) |
-| Pool URL | any Kryptex PRL endpoint above, e.g. `prl-eu.kryptex.network:7048` |
+| Pool URL | PRL pool endpoint , e.g. `prl-eu.kryptex.network:7048` |
 | Pass | x |
 | Extra config | (empty), or `--devices 0,1` to use only some GPUs, or`--tune` to enable offset tuning   |
 
